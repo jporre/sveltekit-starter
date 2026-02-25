@@ -1,0 +1,16 @@
+{
+  "skills": {
+    "agent-browser": {
+      "description": "Automates browser interactions for web testing, form filling, screenshots, and data extraction. Use when the user needs to navigate websites, interact with web pages, fill forms, take screenshots, test web applications, or extract information from web pages",
+      "file": ".claude/skills/agent-browser.md"
+    },
+    "final-review": {
+      "description": "Pre-flight checklist for ALL Svelte code. Catches React-trained mistakes: on:click→onclick, export let→$props(), error handling, $derived vs $effect",
+      "file": ".claude/skills/final-svelte-code-reviewer.md"
+    },
+    "sveltekit-svelte5-tailwind-skill": {
+      "description": "Comprehensive reference for SvelteKit 2 + Svelte 5 + Tailwind v4 integration. Includes SSR constraints, runes patterns, styling, deployment, and migration guides",
+      "file": ".claude/skills/sveltekit-svelte5-tailwind-skill/SKILL.md"
+    }
+  }
+}
