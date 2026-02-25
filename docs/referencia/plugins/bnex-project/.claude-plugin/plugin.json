@@ -1,0 +1,9 @@
+{
+  "name": "bnex-project",
+  "version": "1.0.0",
+  "description": "Paradigma de desarrollo BNEX: SvelteKit Remote Functions, UI Stack (Tailwind + shadcn-svelte), State Management, Seguridad y Flujo de Planificación",
+  "author": {
+    "name": "BNEX Team"
+  },
+  "keywords": ["sveltekit", "remote-functions", "tailwind", "shadcn-svelte", "valibot", "spanish"]
+}
